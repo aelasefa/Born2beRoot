@@ -1,7 +1,6 @@
 # 🔐 Born2beroot Project
 
-This repository contains scripts and configurations for setting up a secure and functional **Debian-based virtual machine** for server management.  
-It includes services that support **WordPress** hosting and a bonus service for easier system administration using **Webmin**.
+This repository documents the Born2beroot Linux system-administration project from the 1337 / 42 Network curriculum. It contains setup notes, not deployable scripts, VM images, or configuration files. The following walkthrough covers a Debian virtual machine, WordPress hosting and the optional Webmin service. Run the commands only inside a disposable lab VM; do not use its example settings or credentials in production.
 
 ---
 
